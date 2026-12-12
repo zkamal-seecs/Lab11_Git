@@ -15,10 +15,11 @@ backup_storage_mb = number_of_backup_copies * total_mb
 backup_storage_gb = backup_storage_mb / 1024
  
 print("Student:", student_name)
-print("Total storage (MB):", total_mb)
+print(f"Total storage: {total_mb:.2f} MB")
 print("Approx. total storage (GB):", total_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 
 print("Total storage required by backups (MB):", backup_storage_mb)
 print("Approx. total storage required by backups (GB):", backup_storage_gb)
+
