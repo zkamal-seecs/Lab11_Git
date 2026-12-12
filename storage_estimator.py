@@ -19,7 +19,7 @@ print(f"Total storage: {total_mb:.2f} MB")
 print("Approx. total storage (GB):", total_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
-
+print(f"Storage with one backup copy: {total_mb * 2:.2f} MB")
 print("Total storage required by backups (MB):", backup_storage_mb)
 print("Approx. total storage required by backups (GB):", backup_storage_gb)
 
